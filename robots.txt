@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gmsolution-official.github.io/sme-software-quote-checklist-kr/sitemap.xml
